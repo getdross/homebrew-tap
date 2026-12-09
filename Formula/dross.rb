@@ -8,12 +8,12 @@ class Dross < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/getdross/dross/releases/download/v0.5.1/dross-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "985a7aac4e82dab9a58d92a1089119ef4a9d628594ad223e8f83733994741d07"
+      url "https://github.com/getdross/dross/releases/download/v0.6.0/dross-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "455296e3a84011bd1b997ec95c8e5203fe4a8f5ccad01262a6e81039c671d185"
     end
     on_intel do
-      url "https://github.com/getdross/dross/releases/download/v0.5.1/dross-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "2576f40a5df4fae5feff0404a2a9dc1fae70b015efe86bfc96c289a86728622e"
+      url "https://github.com/getdross/dross/releases/download/v0.6.0/dross-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "22c896ae7f1a997319a337614fe5a0b79445e245a4dfa8137809df895859a4bc"
     end
   end
 
@@ -22,6 +22,6 @@ class Dross < Formula
   end
 
   test do
-    assert_match "dross 0.5.1", shell_output("#{bin}/dross --version")
+    assert_match "dross 0.6.0", shell_output("#{bin}/dross --version")
   end
 end
